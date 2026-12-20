@@ -1,6 +1,6 @@
 {
   "name": "@gooddollar/gooddapp",
-  "version": "2.76.3",
+  "version": "2.76.4",
   "engines": {
     "node": "22.x",
     "npm": "9.x"
